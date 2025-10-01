@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NEXT Coaching 로고 시안 투표</title>
+  <style>
+    :root{--accent:#6a4dff;--bg:#fcfbfb;--card:#fff;--muted:#667;}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; background:var(--bg); color:#111}
+    .wrap{max-width:980px;margin:32px auto;padding:28px}
+    header{display:flex;align-items:center;gap:16px}
+    header img{height:64px;width:64px;object-fit:contain;border-radius:12px}
+    h1{margin:0;font-size:20px}
+    p.lead{margin:6px 0 20px;color:var(--muted)}
+
+    .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:var(--card);border-radius:14px;padding:14px;box-shadow:0 6px 18px rgba(20,20,30,0.06);border:1px solid rgba(16,16,24,0.04)}
+    .preview{height:160px;border-radius:10px;background:#f6f6f8;display:flex;align-items:center;justify-content:center;margin-bottom:10px;overflow:hidden}
+    .swatches{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}
+    .sw{width:36px;height:36px;border-radius:8px;box-shadow:0 2px 6px rgba(12,12,20,0.06);border:1px solid rgba(0,0,0,0.04)}
+    .meta{font-size:13px;color:var(--muted);margin-bottom:10px;line-height:1.45}
+    label{display:flex;align-items:center;gap:10px}
+    input[type=radio]{width:18px;height:18px}
+    .actions{display:flex;gap:8px;align-items:center;margin-top:18px}
+    button{background:var(--accent);border:0;color:white;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+    button.secondary{background:#fff;border:1px solid rgba(16,16,24,0.06);color:#222}
+    .result{margin-top:18px}
+    .bar{height:14px;background:#eee;border-radius:8px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,#6a4dff,#4ba3ff)}
+    footer{margin-top:28px;font-size:13px;color:var(--muted)}
+
+    /* responsive small */
+    @media (max-width:520px){header{flex-direction:column;align-items:flex-start} .preview{height:120px} .sw{width:30px;height:30px;}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="./logo-placeholder.png" alt="NEXT Coaching"/>
+      <div>
+        <h1>NEXT Coaching 로고 시안 투표</h1>
+        <p class="lead">슬로건: 성장의 NEXT 스텝, 든든한 동반자 NEXT Coaching<br/>아래 3가지 시안 중 가장 적합하다고 생각하는 시안을 선택해주세요.</p>
+      </div>
+    </header>
+
+    <form id="voteForm">
+      <div class="choices">
+
+        <article class="card">
+          <div class="preview" id="preview1">
+            <img src="./image (1).png" alt="시안1" style="max-width:100%;height:100%;object-fit:contain;"/>
+          </div>
+          <div class="swatches">
+            <div class="sw" style="background:#9B6BFF" title="#9B6BFF (넥스트 바이올렛)"></div>
+            <div class="sw" style="background:#E2D7FF" title="#E2D7FF (라이트 라일락)"></div>
+            <div class="sw" style="background:#1B1F3B" title="#1B1F3B (미드나잇 네이비)"></div>
+            <div class="sw" style="background:#4BA3FF" title="#4BA3FF (네온 블루)"></div>
+            <div class="sw" style="background:#F5E6DA" title="#F5E6DA (웜 베이지)"></div>
+          </div>
+          <div class="meta">
+            <strong>컨셉: 따뜻함 + 미래지향</strong>
+            <p><strong>네온 퍼플/라일락</strong>을 포인트 컬러로 채택하여 **NEXT = 변화와 도약**을 강조합니다. 트렌디하고 미래지향적인 **빛, 성장, 앞으로 나아감**의 이미지를 전달합니다.</p>
+          </div>
+          <label><input type="radio" name="choice" value="1" required> 1번 시안 선택</label>
+        </article>
+
+        <article class="card">
+          <div class="preview">
+            <img src="./image (2).png" alt="시안2" style="max-width:100%;height:100%;object-fit:contain;"/>
+          </div>
+          <div class="swatches">
+            <div class="sw" style="background:#1D4E89" title="#1D4E89"></div>
+            <div class="sw" style="background:#04ab8e" title="#04ab8e"></div>
+            <div class="sw" style="background:#FF7A1A" title="#FF7A1A"></div>
+            <div class="sw" style="background:#fbcb22" title="#fbcb22"></div>
+            <div class="sw" style="background:#FFFFFF;border:1px solid #eee" title="#FFFFFF"></div>
+          </div>
+          <div class="meta">
+            <strong>컨셉: 성장과 코칭의 안정감</strong>
+            <p>계단과 **상승 곡선**을 사용하여 **코칭을 통한 성장**을 시각화했습니다. 딥 블루(신뢰)와 브라이트 오렌지(활력) 조합으로 **전문성과 역동성**을 동시에 강조합니다.</p>
+          </div>
+          <label><input type="radio" name="choice" value="2"> 2번 시안 선택</label>
+        </article>
+
+        <article class="card">
+          <div class="preview">
+            <img src="./image (3).png" alt="시안3" style="max-width:100%;height:100%;object-fit:contain;"/>
+          </div>
+          <div class="swatches">
+            <div class="sw" style="background:#E87633" title="#E87633"></div>
+            <div class="sw" style="background:#2F6C8C" title="#2F6C8C"></div>
+            <div class="sw" style="background:#4A4AAA" title="#4A4AAA"></div>
+          </div>
+          <div class="meta">
+            <strong>컨셉: 시작과 끝을 함께하는 동반자</strong>
+            <p>노을 색감(오렌지)을 통해 코칭 여정의 **시작과 끝을 함께하는 동반자** 의미를 담았습니다. 차분한 파란색 계열과 깊이 있는 색조로 **안정감과 진지한 전문성**을 전달합니다.</p>
+          </div>
+          <label><input type="radio" name="choice" value="3"> 3번 시안 선택</label>
+        </article>
+
+      </div>
+
+      <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+        <button type="submit">투표 제출</button>
+        <button type="button" class="secondary" id="showResults">실시간 결과 보기</button>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="result" id="resultsArea" aria-live="polite"></div>
+    </form>
+
+    <footer>
+      GitHub Pages 배포 방법: 저장소에 이 파일을 <code>index.html</code> 이름으로 업로드하면, <code>https://본인아이디.github.io/저장소명/</code> 주소에서 바로 접근 가능합니다.
+      <br/>*투표 결과는 브라우저의 Local Storage에 저장됩니다. (웹훅 주소 미설정 시)
+    </footer>
+  </div>
+
+  <script>
+    const submitToWebhook = ""; // 운영 시 웹훅 URL 추가
+
+    // 로컬 스토리지에서 투표 수를 가져오고 저장하는 함수
+    const getCounts = ()=>{
+      const raw = localStorage.getItem('nc_votes')
+      return raw?JSON.parse(raw):{"1":0,"2":0,"3":0} 
+    }
+    const saveCounts = (counts)=>localStorage.setItem('nc_votes',JSON.stringify(counts))
+
+    // 로컬 스토리지 초기화 확인 (없을 경우 기본값 설정)
+    if(!localStorage.getItem('nc_votes')) saveCounts({"1":0,"2":0,"3":0})
+
+    // 투표 결과를 화면에 렌더링하는 함수
+    function renderResults(){
+      const counts = getCounts();
+      const total = Object.values(counts).reduce((sum, count) => sum + count, 0); 
+      const container = document.getElementById('resultsArea');
+      
+      if(total===0){ container.innerHTML = '<div class="meta">아직 투표가 없습니다.</div>'; return }
+      
+      container.innerHTML = `
+        <div class="meta">총 <strong>${total}</strong>표</div>
+        <div style="display:grid;gap:8px">
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>1번 시안 (미래지향)</span><strong>${counts["1"]}표 (${Math.round((counts["1"]/total)*100)}%)</strong></div>
+            <div class="bar"><i style="width:${Math.round((counts["1"]/total)*100)}%"></i></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>2번 시안 (성장/전문성)</span><strong>${counts["2"]}표 (${Math.round((counts["2"]/total)*100)}%)</strong></div>
+            <div class="bar"><i style="width:${Math.round((counts["2"]/total)*100)}%"></i></div>
+          </div>
+          <div>
+            <div style="display:flex;justify-content:space-between;font-size:13px"><span>3번 시안 (동반자/안정감)</span><strong>${counts["3"]}표 (${Math.round((counts["3"]/total)*100)}%)</strong></div>
+            <div class="bar"><i style="width:${Math.round((counts["3"]/total)*100)}%"></i></div>
+          </div>
+        </div>
+      `
+    }
+
+    // 투표 제출 이벤트 핸들러
+    document.getElementById('voteForm').addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const choice = f.get('choice');
+      
+      if(!choice) return alert('선택해주세요');
+
+      // 투표 수 증가 및 저장 (Local Storage)
+      const counts = getCounts();
+      counts[choice] = (counts[choice]||0)+1;
+      saveCounts(counts);
+
+      // 웹훅 전송 (선택 사항)
+      if(submitToWebhook){
+        try{
+          await fetch(submitToWebhook,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({choice,ts:new Date().toISOString()})});
+        }catch(err){ console.warn('웹훅 전송 실패',err) }
+      }
+
+      // 결과 렌더링 및 알림
+      renderResults();
+      alert('투표가 반영되었습니다. 감사합니다!')
+    })
+
+    // 결과 보기 버튼 이벤트 핸들러
+    document.getElementById('showResults').addEventListener('click',renderResults)
+
+    // 페이지 로드 시 초기 결과 렌더링
+    renderResults();
+  </script>
+</body>
+</html>
